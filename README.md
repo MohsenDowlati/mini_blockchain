@@ -72,5 +72,4 @@ MENU:
 - If mining appears to hang, lower the difficulty.
 - If you enter invalid input (non-numeric difficulty or amounts), the program will terminate due to parsing errors.
 
-## License
-No license is currently specified.
+# This Shit Developed By MOHSEN
